@@ -24,6 +24,8 @@ Maintained under this organization (see the [Repositories tab](https://github.co
 
 Repositories maintained by our researchers and collaborators on their own accounts:
 
+### Nina C. Ferrari ([@ninaferrari](https://github.com/ninaferrari)) - Oregon State University
+- **[vertical-microclimate-hja](https://github.com/ninaferrari/vertical-microclimate-hja)** - Analysis code for vertical microclimate patterns, from understory to canopy, in old-growth and second-growth Douglas-fir trees at Andrews Forest (R) - Data: [EDI](https://doi.org/10.6073/pasta/2500a8ed625569a0dd33ee493bd2d071)
 ### Cole J. Doolittle ([@cojd](https://github.com/cojd)) - Oregon State University and Marquette Postdoc
 - **[FOREG-Understory-Resurvey-Tool-VMT](https://github.com/cojd/FOREG-Understory-Resurvey-Tool-VMT)** - ODK-X tablet software for understory plant inventory surveys at Andrews Forest (JavaScript)
 - **[FOREG-Resurvey-Tool-FRT](https://github.com/cojd/FOREG-Resurvey-Tool-FRT)** - Mobile app for asynchronous data collection for the Andrews ForestGEO (FOREG) project (JavaScript)
